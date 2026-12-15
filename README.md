@@ -24,6 +24,7 @@ Every template is a complete, ready-to-edit website: no frameworks, no build ste
 | Roofing & construction | Ashenford Roofing & Build | [`templates/roofing`](templates/roofing) | [View demo ↗](https://sukumarwp.com/demos/roofing/roofing-1/index.html) |
 | Landscaping & gardening | Alderwick Gardens | [`templates/landscaping`](templates/landscaping) | [View demo ↗](https://sukumarwp.com/demos/landscaping/landscaping-1/index.html) |
 | Cleaning company | Bramblewick | [`templates/cleaning`](templates/cleaning) | [View demo ↗](https://sukumarwp.com/demos/cleaning/cleaning-1/index.html) |
+| Gym & personal trainer | Iron & Oak Athletic | [`templates/gym`](templates/gym) | — |
 
 ## ✨ What's included
 
