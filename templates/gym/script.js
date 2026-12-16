@@ -21,6 +21,7 @@ const formStatus = document.querySelector("#form-status");
 if (trialForm && formStatus) {
   trialForm.addEventListener("submit", (event) => {
     event.preventDefault();
+    if (!trialForm.reportValidity()) return;
     const nameInput = trialForm.querySelector('[name="name"]');
     const guestName = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "there";
     formStatus.textContent = `Thanks, ${guestName}! Your sample intro session request has been recorded.`;
