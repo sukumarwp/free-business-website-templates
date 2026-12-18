@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cedar &amp; Crumb Café | Neighbourhood Kitchen &amp; Roastery</title>
+  <meta name="description" content="Seasonal brunch, sourdough plates, and specialty coffee in Cotswold Market. Book a table or explore our daily menu." />
+  <link rel="icon" type="image/svg+xml" href="logo-mark.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Fictional café &amp; bistro preview &middot; 14 Elm Yard, Cirencester</span>
+      <span>Tue–Sun: 08:00 – 21:00 &middot; <a href="tel:01234567890">01234 567890</a></span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Cedar &amp; Crumb Café home">
+        <img src="logo-mark.svg" alt="" width="40" height="40" />
+        <div class="brand-text">
+          <span class="brand-name">Cedar &amp; Crumb</span>
+          <span class="brand-tag">CAFÉ &amp; NEIGHBOURHOOD KITCHEN</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">Our Story</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#bookings">Hours &amp; Location</a>
+        <a href="#bookings" class="btn btn-primary btn-sm">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">SEASONAL KITCHEN &amp; BAKERY &middot; CIRENCESTER</p>
+          <h1>Honest food, slow-fermented bread &amp; good coffee.</h1>
+          <p class="lead">
+            From morning sourdough bakes and single-origin espresso to relaxed candlelit small plates,
+            everything is cooked fresh daily using Gloucestershire produce.
+          </p>
+          <div class="hero-actions">
+            <a href="#bookings" class="btn btn-primary">Book a Table &nearr;</a>
+            <a href="#menu" class="btn btn-outline">Explore Today&rsquo;s Menu</a>
+          </div>
+          <p class="hero-meta">All-Day Brunch &middot; Evening Bistro &middot; In-House Bakery &middot; Walk-Ins Welcome</p>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg?auto=compress&cs=tinysrgb&w=1000"
+            alt="Warm café interior with wooden tables, freshly brewed coffee, and plated brunch dishes"
+            width="600"
+            height="520"
+          />
+          <figcaption>Morning service at Cedar &amp; Crumb &middot; Open Tue–Sun 08:00 – 21:00</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Café highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-item">
+          <span class="shape shape-diamond" aria-hidden="true"></span>
+          <div>
+            <strong>48-hour sourdough</strong>
+            <p>Baked every morning at 05:30</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="shape shape-triangle" aria-hidden="true"></span>
+          <div>
+            <strong>Local farm produce</strong>
+            <p>Within 25 miles of our kitchen</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="shape shape-circle" aria-hidden="true"></span>
+          <div>
+            <strong>Small-batch roastery</strong>
+            <p>Seasonal single-origin blends</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <span class="shape shape-arrow" aria-hidden="true">&nearr;</span>
+          <div>
+            <strong>Dietary friendly</strong>
+            <p>Vegan &amp; gluten-free choices daily</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">SEASONAL MENU</p>
+            <h2>Fresh from the kitchen &amp; counter</h2>
+          </div>
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All Items</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="brunch">Brunch</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="mains">Plates</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="drinks">Coffee &amp; Bakery</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-card-top">
+              <h3>Smoked Chalk Stream Trout &amp; Sourdough</h3>
+              <span class="price">&pound;13.50</span>
+            </div>
+            <p>Poached free-range Cotswold eggs, whipped dill crème fraîche, pickled shallots, and toasted country loaf.</p>
+            <span class="badge">Brunch &middot; House Favourite</span>
+          </article>
+
+          <article class="menu-card" data-category="brunch">
+            <div class="menu-card-top">
+              <h3>Wild Mushroom &amp; Thyme Brioche</h3>
+              <span class="price">&pound;11.75</span>
+            </div>
+            <p>Roasted chestnut and oyster mushrooms, aged West Country cheddar, garlic butter, and soft herbs.</p>
+            <span class="badge">Brunch &middot; Vegetarian</span>
+          </article>
+
+          <article class="menu-card" data-category="mains">
+            <div class="menu-card-top">
+              <h3>Braised Gloucestershire Short Rib</h3>
+              <span class="price">&pound;18.50</span>
+            </div>
+            <p>Slow-cooked beef short rib, charred heritage carrots, horseradish mash, and red wine reduction.</p>
+            <span class="badge">Evening Plate &middot; Gluten Free</span>
+          </article>
+
+          <article class="menu-card" data-category="mains">
+            <div class="menu-card-top">
+              <h3>Charred Aubergine &amp; Tahini Flatbread</h3>
+              <span class="price">&pound;14.00</span>
+            </div>
+            <p>Wood-fired flatbread, smoky roasted aubergine, pomegranate, toasted pine nuts, and herb oil.</p>
+            <span class="badge">Evening Plate &middot; Plant-Based</span>
+          </article>
+
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-card-top">
+              <h3>Brown Butter Cardamom Knot</h3>
+              <span class="price">&pound;3.95</span>
+            </div>
+            <p>Hand-rolled laminated brioche dough glazed with burnt honey, freshly cracked cardamom, and sea salt.</p>
+            <span class="badge">Bakery &middot; Baked Fresh</span>
+          </article>
+
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-card-top">
+              <h3>House Flat White / Pour-Over</h3>
+              <span class="price">&pound;3.60</span>
+            </div>
+            <p>Double ristretto of our seasonal Ethiopian &amp; Colombian blend with velvety organic Somerset milk or oat.</p>
+            <span class="badge">Roastery &middot; All Day</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <figure class="about-media">
+          <img
+            src="https://images.pexels.com/photos/2074130/pexels-photo-2074130.jpeg?auto=compress&cs=tinysrgb&w=900"
+            alt="Artisan baker scoring fresh loaves of sourdough bread on a wooden counter"
+            width="540"
+            height="420"
+            loading="lazy"
+          />
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow">OUR STORY</p>
+          <h2>Built around a wood-fired oven and neighbourhood hospitality.</h2>
+          <p>
+            Opened in 2021 by baker Clara Vance and chef Tom Aldridge, Cedar &amp; Crumb started with two
+            deck ovens and twelve indoor tables. Today we partner directly with organic dairy farms,
+            market gardeners, and independent coffee growers.
+          </p>
+          <ul class="about-list">
+            <li>Zero-waste bakery programme turning surplus loaves into evening croutons and puddings</li>
+            <li>Covered courtyard garden open year-round with heaters and dog-friendly seating</li>
+            <li>Private evening supper club hire available for groups of up to 28 guests</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">GUEST NOTES</p>
+            <h2>What regulars say</h2>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <p>&ldquo;Easily the best sourdough and flat white in town. The cardamom knots sell out by mid-morning for good reason.&rdquo;</p>
+            <footer>&mdash; Hannah R., Local Regular</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <p>&ldquo;Warm lighting, unhurried service, and the evening short rib plate tastes like a proper neighbourhood bistro.&rdquo;</p>
+            <footer>&mdash; David M., Cirencester</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <p>&ldquo;Booked for six on a Sunday morning—easy online reservation, great vegan choices, and genuinely welcoming staff.&rdquo;</p>
+            <footer>&mdash; Priya K., Visiting Guest</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="bookings">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <p class="eyebrow">VISIT &amp; RESERVATIONS</p>
+          <h2>Reserve your table</h2>
+          <p>
+            We keep half our tables free for walk-ins every day, and recommend booking ahead for weekend
+            brunch or evening dinner service.
+          </p>
+
+          <dl class="info-list">
+            <div>
+              <dt>Address</dt>
+              <dd>14 Elm Yard, Cirencester, GL7 2AA</dd>
+            </div>
+            <div>
+              <dt>Opening Hours</dt>
+              <dd>Tue–Sun: 08:00 – 21:00 (Closed Mondays)</dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:01234567890">01234 567890</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:bookings@cedarandcrumb.example.com">bookings@cedarandcrumb.example.com</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="booking-form" id="booking-form" novalidate>
+          <h3>Request a Table</h3>
+          <div class="form-row">
+            <label for="guest-name">Full name</label>
+            <input type="text" id="guest-name" name="name" placeholder="e.g. Samira Patel" required />
+          </div>
+          <div class="form-row">
+            <label for="guest-email">Email address</label>
+            <input type="email" id="guest-email" name="email" placeholder="samira@example.com" required />
+          </div>
+          <div class="form-split">
+            <div class="form-row">
+              <label for="booking-date">Date</label>
+              <input type="date" id="booking-date" name="date" required />
+            </div>
+            <div class="form-row">
+              <label for="party-size">Guests</label>
+              <select id="party-size" name="guests">
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="8">8 Guests</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="booking-notes">Dietary notes (optional)</label>
+            <input type="text" id="booking-notes" name="notes" placeholder="Allergies, highchair, or courtyard preference" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Table Request</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Cedar &amp; Crumb Café</strong>
+        <p>14 Elm Yard, Cirencester &middot; Open Tue–Sun: 08:00 – 21:00</p>
+      </div>
+      <p class="footer-copy">&copy; 2026 Cedar &amp; Crumb Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

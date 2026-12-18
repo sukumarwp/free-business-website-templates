@@ -25,6 +25,7 @@ Every template is a complete, ready-to-edit website: no frameworks, no build ste
 | Landscaping & gardening | Alderwick Gardens | [`templates/landscaping`](templates/landscaping) | [View demo ↗](https://sukumarwp.com/demos/landscaping/landscaping-1/index.html) |
 | Cleaning company | Bramblewick | [`templates/cleaning`](templates/cleaning) | [View demo ↗](https://sukumarwp.com/demos/cleaning/cleaning-1/index.html) |
 | Gym & personal trainer | Iron & Oak Athletic | [`templates/gym`](templates/gym) | — |
+| Restaurant & café | Cedar & Crumb Café | [`templates/restaurant`](templates/restaurant) | — |
 
 ## ✨ What's included
 
